@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Chudasama - Academic Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.6;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.profile-card{
+    background:linear-gradient(135deg,#007bff,#0056b3);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+.profile-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:white;
+    color:#007bff;
+    font-size:48px;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+}
+
+.profile-card h1{
+    margin-top:15px;
+    font-size:2rem;
+}
+
+.profile-card p{
+    opacity:0.95;
+    margin-top:8px;
+}
+
+.section{
+    background:white;
+    margin-top:25px;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.section h2{
+    color:#007bff;
+    margin-bottom:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#007bff;
+    color:white;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+}
+
+.badge{
+    background:#28a745;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:#f8f9fa;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+}
+
+.card h3{
+    color:#007bff;
+}
+
+.card .score{
+    font-size:30px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:12px;
+}
+
+.skill{
+    background:#eaf2ff;
+    padding:12px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:600;
+}
+
+a{
+    color:#007bff;
+    text-decoration:none;
+    font-weight:600;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    margin-top:25px;
+    color:#666;
+}
+
+@media(max-width:600px){
+
+    .profile-card h1{
+        font-size:1.6rem;
+    }
+
+    th,td{
+        font-size:13px;
+        padding:8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="profile-card">
+        <div class="profile-img">AC</div>
+
+        <h1>Aditya Chudasama</h1>
+
+        <p>MCA Student | AI Engineer Aspirant | Software Developer</p>
+
+        <p>Passionate about Artificial Intelligence, DevOps, Cloud Computing and Software Development</p>
+    </div>
+
+    <div class="section">
+        <h2>Academic Overview</h2>
+
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Performance</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>SSC (10th)</td>
+                <td>496/600 | Percentile Rank 97.84</td>
+                <td><span class="badge">Excellent</span></td>
+            </tr>
+
+            <tr>
+                <td>HSC (12th Commerce)</td>
+                <td>610/700 | Percentile Rank 98.40</td>
+                <td><span class="badge">Excellent</span></td>
+            </tr>
+
+            <tr>
+                <td>BCA</td>
+                <td>73.11% | First Class With Distinction</td>
+                <td><span class="badge">Graduated</span></td>
+            </tr>
+
+            <tr>
+                <td>MCA</td>
+                <td>Currently Pursuing</td>
+                <td><span class="badge">Active</span></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>MCA Performance</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>MCA Semester 1</h3>
+                <div class="score">8.60</div>
+                <p>SGPA</p>
+            </div>
+
+            <div class="card">
+                <h3>MCA Semester 2</h3>
+                <div class="score">8.36</div>
+                <p>SGPA</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>BCA Highlights</h2>
+
+        <table>
+            <tr>
+                <th>Semester</th>
+                <th>Marks</th>
+            </tr>
+
+            <tr><td>Semester 1</td><td>339/380</td></tr>
+            <tr><td>Semester 2</td><td>289/380</td></tr>
+            <tr><td>Semester 3</td><td>254/380</td></tr>
+            <tr><td>Semester 4</td><td>285/380</td></tr>
+            <tr><td>Semester 5</td><td>235/380</td></tr>
+            <tr><td>Semester 6</td><td>265/380</td></tr>
+
+            <tr>
+                <th>Total</th>
+                <th>1667/2280 (73.11%)</th>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <div class="skill">Artificial Intelligence</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">C Programming</div>
+            <div class="skill">Web Development</div>
+            <div class="skill">Database Management</div>
+            <div class="skill">Linux</div>
+            <div class="skill">DevOps</div>
+            <div class="skill">Cloud Computing</div>
+            <div class="skill">Computer Networks</div>
+            <div class="skill">Network Security</div>
+            <div class="skill">Software Engineering</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Professional Profiles</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>LinkedIn Profile</h3>
+                <p>
+                    <a href="https://www.linkedin.com/in/aditya-chudasama-02347b2a6/"
+                       target="_blank">
+                       Visit LinkedIn
+                    </a>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Academic Documents</h3>
+                <p>
+                    <a href="https://drive.google.com/drive/folders/1KdCgNbQEIIKNsFO4dQIQr9ihyjNA_xJN?usp=drive_link"
+                       target="_blank">
+                       Open Google Drive
+                    </a>
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Career Objective</h2>
+
+        <p>
+            MCA student with strong academic performance and a passion for
+            Artificial Intelligence, Cloud Computing, DevOps, and Software
+            Engineering. Seeking opportunities to build innovative AI-powered
+            solutions and contribute to cutting-edge technology projects.
+        </p>
+    </div>
+
+    <div class="footer">
+        © 2026 Aditya Chudasama | Academic Portfolio
+    </div>
+
+</div>
+
+</body>
+</html>
